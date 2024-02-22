@@ -3,12 +3,10 @@ node_modules/
 dist/
 build/
 
-.env
-.env.local
 
 *.log
 npm-debug.log*
 
 coverage/
-.vscode/
 .idea/
+config.bat
